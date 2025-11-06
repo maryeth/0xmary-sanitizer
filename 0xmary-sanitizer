@@ -1,0 +1,24 @@
+"""
+Small utility for reversing a string in Python.
+
+This simple helper function demonstrates basic string manipulation
+and input validation. It's useful for quick testing, small tools,
+or coding exercises.
+"""
+
+def reverse_string(text: str) -> str:
+    """
+    Returns the reversed version of the input string.
+    Raises a TypeError if the input is not a string.
+    """
+    if not isinstance(text, str):
+        raise TypeError("Expected a string input")
+
+    # Reverse the string using slicing
+    return text[::-1]
+
+
+if __name__ == "__main__":
+    examples = ["Hello", "Python", "12345", "Racecar"]
+    for e in examples:
+        print(f"Original: {e} -> Reversed: {reverse_string(e)}")
